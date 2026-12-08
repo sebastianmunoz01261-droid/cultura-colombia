@@ -54,6 +54,8 @@ fig_espacios = px.bar(
     y='Departamento',
     title='Espacios culturales por departamento',
     labels={'Registro': 'Cantidad de registros', 'Departamento': 'Departamento'}
+
+color_discrete_sequence=['#2E8B57']
 )
 
 st.plotly_chart(fig_espacios, width='stretch')
